@@ -1,0 +1,31 @@
+item,amount_gbp_m,source
+loans_net,25920.6,FY2025 results note 18 / balance sheet
+hedged_mortgages,17348.2,FY2025 results note 23 (portfolio fair value hedge: hedged item)
+mortgage_swaps_nominal,17275.9,FY2025 results note 23 (hedging instrument nominal)
+bank_of_england_and_banks,3053.0,FY2025 results balance sheet (loans and advances to credit institutions)
+investment_securities,1814.5,FY2025 results balance sheet
+retail_deposits_fixed,13171.5,FY2025 results note on retail deposits (fixed rate)
+retail_deposits_variable,11079.6,FY2025 results note on retail deposits (variable rate)
+retail_deposits_on_demand,10091.4,FY2025 results note 41 contractual maturity
+retail_deposits_under_3m,6678.5,FY2025 results note 41 contractual maturity
+retail_deposits_3_to_12m,5823.1,FY2025 results note 41 contractual maturity
+retail_deposits_1_to_5y,1658.1,FY2025 results note 41 contractual maturity
+hedged_deposits,8254.6,FY2025 results note 23 (hedged item)
+deposit_swaps_nominal,8313.1,FY2025 results note 23 (hedging instrument nominal)
+iltr,1509.9,FY2025 results (Bank of England ILTR drawings)
+repo,328.2,FY2025 results (commercial repo)
+other_customers,478.4,FY2025 results balance sheet (amounts owed to other customers)
+debt_securities,1010.0,FY2025 results balance sheet (asset-backed notes)
+senior_and_sub_debt,983.5,FY2025 results balance sheet (723.4 senior + 260.1 subordinated; 765.0 nominal micro-hedged)
+swaps_total_nominal,32264.8,FY2025 results note 22
+swap_average_fixed_rate_pct,3.64,FY2025 results note 22
+tier1,2142.9,Pillar 3 Dec 2025 UK IRRBB1 / note 49
+net_interest_income,679.4,FY2025 results
+total_assets,31122.7,FY2025 results balance sheet
+cet1,1975.8,FY2025 results capital note (Common Equity Tier 1 capital)
+shareholders_equity,2296.7,FY2025 results (shareholders' funds including 167.1 of other equity instruments)
+intangible_assets,66.9,FY2025 results balance sheet
+share_buyback_announced,100.0,FY2025 results (repurchase programme starting 6 March 2026)
+structural_hedge_disclosed,1409.7,2025 interim results at 30 June 2025 (receive-fixed swaps with a weighted average life of 2.5 years); last disclosed figure
+micro_hedged_debt_swaps,765.0,FY2025 results note 23 (nominal of swaps on senior and subordinated debt)
+securities_hedge_swaps,276.0,FY2025 results note 23 (nominal of swaps on investment securities)

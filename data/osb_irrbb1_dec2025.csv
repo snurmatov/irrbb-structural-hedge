@@ -1,0 +1,7 @@
+scenario,delta_eve_gbp_m,delta_nii_gbp_m
+Parallel up,-52.0,30.0
+Parallel down,28.2,-31.5
+Steepener,5.6,
+Flattener,-20.5,
+Short rates up,-35.7,
+Short rates down,18.8,

@@ -1,0 +1,5 @@
+measure,amount_gbp_m,shock,limit,source
+Economic value at risk (maximum decrease),13.0,six shaped scenarios (sizes not published),1.5% of Tier 1,FY2025 results note 41
+Earnings at risk over 1 year (maximum decrease),12.7,parallel +/-100bp,4% of full-year NII,FY2025 results note 41
+Earnings at risk over 3 years,41.5,parallel +/-100bp,4% of three-year NII,FY2025 results note 41
+Basis risk (maximum decrease in NII),11.3,four scenarios,2.5% to 3% of full-year NII,FY2025 results note 41
