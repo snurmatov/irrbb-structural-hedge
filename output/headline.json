@@ -1,0 +1,513 @@
+{
+  "valuation_date": "2025-12-31",
+  "tier1": 2142.9,
+  "cet1": 1975.8,
+  "net_interest_income": 679.4,
+  "eligible_equity": 1875.8,
+  "structural_hedge_disclosed": 1409.7,
+  "recommended_hedge": 1700.0,
+  "fitted_parameters": {
+    "mortgage_prepayment": 0.029314337754304864,
+    "savings_repricing_months": 0.496317563330192,
+    "matched_mortgage_extra_months": 0.17459415577269827
+  },
+  "fit": {
+    "rmse_before": 7.656933525069379,
+    "rmse_fitted": 3.9603992549208042,
+    "rmse_left_out": 5.900472907359117,
+    "condition_number": 24.503902366893687,
+    "signs_right": true
+  },
+  "comparison": [
+    {
+      "target": "Parallel up",
+      "osb_published": -52.0,
+      "model_before_fit": -39.98216131270726,
+      "model_fitted": -47.15232556969124,
+      "residual": 4.847674430308757,
+      "predicted_when_left_out": -45.43918798758216,
+      "left_out_error": 6.560812012417841,
+      "relative_error": 0.0932245082751684,
+      "residual_share_of_tier1": 0.0022622028234209513
+    },
+    {
+      "target": "Parallel down",
+      "osb_published": 28.2,
+      "model_before_fit": 22.82254336982305,
+      "model_fitted": 30.563821125136656,
+      "residual": 2.3638211251366563,
+      "predicted_when_left_out": 35.83873954817682,
+      "left_out_error": 7.638739548176819,
+      "relative_error": 0.08382344415378214,
+      "residual_share_of_tier1": 0.0011030944631745094
+    },
+    {
+      "target": "Steepener",
+      "osb_published": 5.6,
+      "model_before_fit": 3.8028808672492005,
+      "model_fitted": 7.944461091879134,
+      "residual": 2.3444610918791344,
+      "predicted_when_left_out": 8.600294722990043,
+      "left_out_error": 3.000294722990043,
+      "relative_error": 0.4186537664069883,
+      "residual_share_of_tier1": 0.001094059961677696
+    },
+    {
+      "target": "Flattener",
+      "osb_published": -20.5,
+      "model_before_fit": -11.028808412967237,
+      "model_fitted": -16.458242175425312,
+      "residual": 4.041757824574688,
+      "predicted_when_left_out": -14.612430460043697,
+      "left_out_error": 5.887569539956303,
+      "relative_error": 0.19715891827193602,
+      "residual_share_of_tier1": 0.0018861159291496048
+    },
+    {
+      "target": "Short rates up",
+      "osb_published": -35.7,
+      "model_before_fit": -22.95751485537926,
+      "model_fitted": -30.24979385632537,
+      "residual": 5.4502061436746345,
+      "predicted_when_left_out": -28.658273650080673,
+      "left_out_error": 7.04172634991933,
+      "relative_error": 0.15266683875839313,
+      "residual_share_of_tier1": 0.0025433786661415063
+    },
+    {
+      "target": "Short rates down",
+      "osb_published": 18.8,
+      "model_before_fit": 17.375986653456152,
+      "model_fitted": 24.86543759803351,
+      "residual": 6.065437598033508,
+      "predicted_when_left_out": 26.245783161211534,
+      "left_out_error": 7.4457831612115335,
+      "relative_error": 0.32262965946986744,
+      "residual_share_of_tier1": 0.0028304809361302478
+    },
+    {
+      "target": "NII, rates up",
+      "osb_published": 30.0,
+      "model_before_fit": 35.06431991209695,
+      "model_fitted": 28.887351887087448,
+      "residual": -1.1126481129125523,
+      "predicted_when_left_out": 28.016740031245057,
+      "left_out_error": -1.9832599687549433,
+      "relative_error": -0.03708827043041841,
+      "residual_share_of_tier1": 0.0005192254015178273
+    },
+    {
+      "target": "NII, rates down",
+      "osb_published": -31.5,
+      "model_before_fit": -35.06431991209695,
+      "model_fitted": -28.887351887087448,
+      "residual": 2.6126481129125523,
+      "predicted_when_left_out": -26.549657829054,
+      "left_out_error": 4.950342170946001,
+      "relative_error": 0.08294120993373182,
+      "residual_share_of_tier1": 0.0012192114017978218
+    }
+  ],
+  "checks": [
+    {
+      "measure": "Structural hedge notional",
+      "model": 1493.6818709724164,
+      "osb_published": 1409.7,
+      "note": "Hedge size at which the model matches OSB's parallel-up EVE exactly; OSB's figure is at 30 June 2025",
+      "difference_pct": 0.05957428599873471
+    },
+    {
+      "measure": "Earnings at risk, 1 year",
+      "model": 11.554940754835016,
+      "osb_published": 12.7,
+      "note": "Largest fall in 12-month NII for a 100bp parallel move; OSB note 41",
+      "difference_pct": -0.09016214528858135
+    },
+    {
+      "measure": "Earnings at risk, 3 years",
+      "model": 37.988874693010075,
+      "osb_published": 41.5,
+      "note": "Same over three years; OSB note 41",
+      "difference_pct": -0.08460542908409463
+    }
+  ],
+  "irrbb1": [
+    {
+      "scenario": "Parallel up",
+      "eve_osb_published": -52.0,
+      "eve_model_legacy_shocks": -47.15232556969124,
+      "eve_model_current_shocks": -51.7282652595286,
+      "nii_osb_published": 30.0,
+      "nii_model_legacy_shocks": 28.887351887087448,
+      "nii_model_current_shocks": 31.776087075796454
+    },
+    {
+      "scenario": "Parallel down",
+      "eve_osb_published": 28.2,
+      "eve_model_legacy_shocks": 30.563821125136656,
+      "eve_model_current_shocks": 33.69697809909189,
+      "nii_osb_published": -31.5,
+      "nii_model_legacy_shocks": -28.887351887087448,
+      "nii_model_current_shocks": -31.776087075796454
+    },
+    {
+      "scenario": "Steepener",
+      "eve_osb_published": 5.6,
+      "eve_model_legacy_shocks": 7.944461091879134,
+      "eve_model_current_shocks": 8.15636613716947,
+      "nii_osb_published": NaN,
+      "nii_model_legacy_shocks": NaN,
+      "nii_model_current_shocks": NaN
+    },
+    {
+      "scenario": "Flattener",
+      "eve_osb_published": -20.5,
+      "eve_model_legacy_shocks": -16.458242175425312,
+      "eve_model_current_shocks": -22.235313037597848,
+      "nii_osb_published": NaN,
+      "nii_model_legacy_shocks": NaN,
+      "nii_model_current_shocks": NaN
+    },
+    {
+      "scenario": "Short rates up",
+      "eve_osb_published": -35.7,
+      "eve_model_legacy_shocks": -30.24979385632537,
+      "eve_model_current_shocks": -42.57974718995547,
+      "nii_osb_published": NaN,
+      "nii_model_legacy_shocks": NaN,
+      "nii_model_current_shocks": NaN
+    },
+    {
+      "scenario": "Short rates down",
+      "eve_osb_published": 18.8,
+      "eve_model_legacy_shocks": 24.86543759803351,
+      "eve_model_current_shocks": 35.62038814404468,
+      "nii_osb_published": NaN,
+      "nii_model_legacy_shocks": NaN,
+      "nii_model_current_shocks": NaN
+    }
+  ],
+  "outlier_test_today": {
+    "worst_scenario": "Parallel up",
+    "worst_change": -51.7282652595286,
+    "share_of_tier1": 0.024139374333626673,
+    "notify_pra": false
+  },
+  "floor_binds": false,
+  "equity_view": [
+    {
+      "scenario": "Parallel up",
+      "regulatory_equity_excluded": -51.7282652595286,
+      "economic_hedged_equity_included": 37.42487306701048,
+      "effect_of_structural_hedge": -89.15313832653942
+    },
+    {
+      "scenario": "Parallel down",
+      "regulatory_equity_excluded": 33.69697809909189,
+      "economic_hedged_equity_included": -63.81734774923359,
+      "effect_of_structural_hedge": 97.51432584832514
+    },
+    {
+      "scenario": "Steepener",
+      "regulatory_equity_excluded": 8.15636613716947,
+      "economic_hedged_equity_included": 5.316725735566251,
+      "effect_of_structural_hedge": 2.839640401602537
+    },
+    {
+      "scenario": "Flattener",
+      "regulatory_equity_excluded": -22.235313037597848,
+      "economic_hedged_equity_included": 3.7393420648280653,
+      "effect_of_structural_hedge": -25.974655102426368
+    },
+    {
+      "scenario": "Short rates up",
+      "regulatory_equity_excluded": -42.57974718995547,
+      "economic_hedged_equity_included": 22.542297751518163,
+      "effect_of_structural_hedge": -65.12204494147375
+    },
+    {
+      "scenario": "Short rates down",
+      "regulatory_equity_excluded": 35.62038814404468,
+      "economic_hedged_equity_included": -33.09735334828656,
+      "effect_of_structural_hedge": 68.71774149233067
+    }
+  ],
+  "decision": [
+    {
+      "structural_hedge": 0.0,
+      "option": "No hedge",
+      "share_of_eligible_equity": 0.0,
+      "regulatory_worst_eve_change": -63.81734774923325,
+      "regulatory_worst_scenario": "Parallel down",
+      "regulatory_share_of_tier1": 0.029780833332975522,
+      "economic_worst_eve_change": -63.81734774923325,
+      "economic_share_of_tier1": 0.029780833332975522,
+      "nii_1y_down_275": -66.98921832579639,
+      "nii_3y_down_275": -186.8487491557771,
+      "nii_1y_down_100": -24.359715754835022,
+      "nii_3y_down_100": -67.94499969301,
+      "ear_1y_share_of_nii": 0.03585474794647486,
+      "ear_3y_share_of_3y_nii": 0.03333578632764695
+    },
+    {
+      "structural_hedge": 1409.7,
+      "option": "Today",
+      "share_of_eligible_equity": 0.7515193517432562,
+      "regulatory_worst_eve_change": -51.7282652595286,
+      "regulatory_worst_scenario": "Parallel up",
+      "regulatory_share_of_tier1": 0.024139374333626673,
+      "economic_worst_eve_change": -63.81734774923359,
+      "economic_share_of_tier1": 0.02978083333297568,
+      "nii_1y_down_275": -31.776087075796454,
+      "nii_3y_down_275": -104.46940540577725,
+      "nii_1y_down_100": -11.554940754835016,
+      "nii_3y_down_100": -37.988874693010075,
+      "ear_1y_share_of_nii": 0.017007566610001495,
+      "ear_3y_share_of_3y_nii": 0.018638443083608125
+    },
+    {
+      "structural_hedge": 1700.0,
+      "option": "Recommended",
+      "share_of_eligible_equity": 0.906279987205459,
+      "regulatory_worst_eve_change": -70.08760132833368,
+      "regulatory_worst_scenario": "Parallel up",
+      "regulatory_share_of_tier1": 0.03270689314869274,
+      "economic_worst_eve_change": -63.81734774923393,
+      "economic_share_of_tier1": 0.02978083333297584,
+      "nii_1y_down_275": -24.52463499246312,
+      "nii_3y_down_275": -87.50499915577711,
+      "nii_1y_down_100": -8.91804908816836,
+      "nii_3y_down_100": -31.819999693010004,
+      "ear_1y_share_of_nii": 0.01312636015332405,
+      "ear_3y_share_of_3y_nii": 0.015611814195373372
+    },
+    {
+      "structural_hedge": 1875.8,
+      "option": "All eligible equity",
+      "share_of_eligible_equity": 1.0,
+      "regulatory_worst_eve_change": -81.20565603345176,
+      "regulatory_worst_scenario": "Parallel up",
+      "regulatory_share_of_tier1": 0.03789521491131259,
+      "economic_worst_eve_change": -63.817347749233136,
+      "economic_share_of_tier1": 0.02978083333297547,
+      "nii_1y_down_275": -20.133297492463043,
+      "nii_3y_down_275": -77.23168665577714,
+      "nii_1y_down_100": -7.32119908816837,
+      "nii_3y_down_100": -28.084249693010065,
+      "ear_1y_share_of_nii": 0.010775977462714706,
+      "ear_3y_share_of_3y_nii": 0.01377894695957711
+    }
+  ],
+  "tenors": [
+    {
+      "ladder_years": 3,
+      "average_life_years": 1.5,
+      "worst_eve_change": -42.6343738346651,
+      "share_of_tier1": 0.01989564320997951,
+      "nii_1y_down_275": -27.381579436907487,
+      "nii_3y_down_275": -114.7758324891106
+    },
+    {
+      "ladder_years": 5,
+      "average_life_years": 2.5,
+      "worst_eve_change": -70.08760132833368,
+      "share_of_tier1": 0.03270689314869274,
+      "nii_1y_down_275": -24.52463499246312,
+      "nii_3y_down_275": -87.50499915577711
+    },
+    {
+      "ladder_years": 7,
+      "average_life_years": 3.5,
+      "worst_eve_change": -106.09071236322313,
+      "share_of_tier1": 0.04950800894265861,
+      "nii_1y_down_275": -23.300230230558327,
+      "nii_3y_down_275": -75.81749915577711
+    }
+  ],
+  "per_bn": {
+    "regulatory_eve": -63.2426319972606,
+    "nii_1y_down_275": 24.979166666666675,
+    "nii_3y_down_275": 58.43749999999999
+  },
+  "sensitivity": [
+    {
+      "case": "Base case",
+      "eve_parallel_up": -51.7282652595286,
+      "eve_parallel_down": 33.69697809909189,
+      "worst_eve_change": -51.7282652595286,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.024139374333626673,
+      "nii_1y_rates_down": -31.776087075796454,
+      "nii_3y_rates_down": -104.46940540577725
+    },
+    {
+      "case": "Prepayment 1% a year",
+      "eve_parallel_up": -76.2934658833151,
+      "eve_parallel_down": 75.16279801282144,
+      "worst_eve_change": -76.2934658833151,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.03560290535410662,
+      "nii_1y_rates_down": -31.776087075796454,
+      "nii_3y_rates_down": -104.46940540577725
+    },
+    {
+      "case": "Prepayment 6% a year",
+      "eve_parallel_up": -13.703725818308612,
+      "eve_parallel_down": -29.494141376775815,
+      "worst_eve_change": -29.494141376775815,
+      "worst_scenario": "Parallel down",
+      "share_of_tier1": 0.013763657369347993,
+      "nii_1y_rates_down": -31.776087075796454,
+      "nii_3y_rates_down": -104.46940540577725
+    },
+    {
+      "case": "Mortgage swaps 3% short",
+      "eve_parallel_up": -83.57806061336487,
+      "eve_parallel_down": 68.37785887181121,
+      "worst_eve_change": -83.57806061336487,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.039002314906605474,
+      "nii_1y_rates_down": -18.155102170796454,
+      "nii_3y_rates_down": -74.71725880577719
+    },
+    {
+      "case": "Mortgage swaps 3% over (pipeline falls through)",
+      "eve_parallel_up": -19.878469905691873,
+      "eve_parallel_down": -0.9839026736251526,
+      "worst_eve_change": -19.878469905691873,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.00927643376064766,
+      "nii_1y_rates_down": -45.397071980796454,
+      "nii_3y_rates_down": -134.2215520057773
+    },
+    {
+      "case": "Unswapped fixed mortgages 6 months longer than matching savings",
+      "eve_parallel_up": -112.88573331137468,
+      "eve_parallel_down": 97.16693797632865,
+      "worst_eve_change": -112.88573331137468,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.05267895529953552,
+      "nii_1y_rates_down": 14.073943627408497,
+      "nii_3y_rates_down": -40.06017615334849
+    },
+    {
+      "case": "Savings reprice at once",
+      "eve_parallel_up": -64.27665091229301,
+      "eve_parallel_down": 46.274153444567446,
+      "worst_eve_change": -64.27665091229301,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.029995170522326288,
+      "nii_1y_rates_down": -19.1742119046703,
+      "nii_3y_rates_down": -91.86753023465099
+    },
+    {
+      "case": "Savings reprice after 3 months",
+      "eve_parallel_up": 10.935804486019151,
+      "eve_parallel_down": -29.457169146874776,
+      "worst_eve_change": -55.451105434695364,
+      "worst_scenario": "Short rates down",
+      "share_of_tier1": 0.02587666500289111,
+      "nii_1y_rates_down": -95.34646190467026,
+      "nii_3y_rates_down": -168.03978023465106
+    },
+    {
+      "case": "Savers get 80% of a rate move",
+      "eve_parallel_up": -51.7282652595286,
+      "eve_parallel_down": 33.69697809909189,
+      "worst_eve_change": -51.7282652595286,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.024139374333626673,
+      "nii_1y_rates_down": -90.19351204157113,
+      "nii_3y_rates_down": -284.762430371552
+    },
+    {
+      "case": "20% of variable savings stable for 2.5 years, unhedged",
+      "eve_parallel_up": 83.84629828244204,
+      "eve_parallel_down": -114.60553991618451,
+      "worst_eve_change": -114.60553991618451,
+      "worst_scenario": "Parallel down",
+      "share_of_tier1": 0.05348151566390616,
+      "nii_1y_rates_down": -90.19351204157118,
+      "nii_3y_rates_down": -284.7624303715519
+    },
+    {
+      "case": "Early redemption of fixed savings 5% a year",
+      "eve_parallel_up": -56.14214671809623,
+      "eve_parallel_down": 36.84654106312587,
+      "worst_eve_change": -56.14214671809623,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.026199144485555194,
+      "nii_1y_rates_down": -31.776087075796454,
+      "nii_3y_rates_down": -104.46940540577725
+    },
+    {
+      "case": "Five-year fixes 70% of fixed stock",
+      "eve_parallel_up": -55.60434065825757,
+      "eve_parallel_down": 40.58235663887672,
+      "worst_eve_change": -55.60434065825757,
+      "worst_scenario": "Parallel up",
+      "share_of_tier1": 0.02594817334371999,
+      "nii_1y_rates_down": -31.808893200796405,
+      "nii_3y_rates_down": -104.72787790577752
+    }
+  ],
+  "osb_ear_limit": 0.04,
+  "recommended_share": 0.9,
+  "swap_reconciliation": [
+    {
+      "line": "Mortgage swaps in the portfolio fair value hedge (pay fixed)",
+      "nominal": 17275.9,
+      "in_model": true
+    },
+    {
+      "line": "Savings swaps in hedge accounting (receive fixed)",
+      "nominal": 8313.1,
+      "in_model": true
+    },
+    {
+      "line": "Structural hedge (receive fixed), as last disclosed at 30 June 2025",
+      "nominal": 1409.7,
+      "in_model": true
+    },
+    {
+      "line": "Mortgage swaps de-designated against it (pay fixed), assumed equal",
+      "nominal": 1409.7,
+      "in_model": true
+    },
+    {
+      "line": "Swaps on senior and subordinated debt",
+      "nominal": 765.0,
+      "in_model": false
+    },
+    {
+      "line": "Swaps on investment securities",
+      "nominal": 276.0,
+      "in_model": false
+    },
+    {
+      "line": "Remainder: mortgage pipeline and other swaps, assumed matched by offers to lend",
+      "nominal": 2815.399999999998,
+      "in_model": false
+    },
+    {
+      "line": "Total published nominal",
+      "nominal": 32264.8,
+      "in_model": null
+    }
+  ],
+  "assumptions": {
+    "five_year_share_of_fixed_stock": 0.82,
+    "mortgage_prepayment": 0.029314337754304864,
+    "deposit_early_redemption": 0.02,
+    "longest_fixed_deposit_months": 36,
+    "savings_repricing_months": 0.496317563330192,
+    "savings_pass_through": 1.0,
+    "variable_mortgage_repricing_months": 1.0,
+    "wholesale_repricing_months": 1.5,
+    "structural_hedge_months": 60,
+    "matched_mortgage_extra_months": 0.17459415577269827,
+    "mortgage_swap_ratio": 1.0,
+    "savings_core_share": 0.0,
+    "savings_core_months": 30
+  }
+}
